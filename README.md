@@ -6,7 +6,7 @@ I build systems that make financial operations run cleaner. I combine 11+ years 
 
 My approach begins with a business problem, translates it into requirements, and selects technology based on feasibility, reliability, cost, and measurable outcomes.
 
-[LinkedIn](https://www.linkedin.com/in/alexlangenderfer) · [GitHub profile](https://github.com/thedarklordswife)
+[LinkedIn](https://www.linkedin.com/in/alexlangenderfer) · [GitHub profile](https://github.com/alexlangenderfer)
 
 ## Featured independent development
 
