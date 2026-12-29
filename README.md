@@ -1,0 +1,44 @@
+# Alexandria Langenderfer | Technical Portfolio
+
+**Financial operations · Business systems development · Automation · Data analytics**
+
+I build systems that make financial operations run cleaner. I combine 11+ years of finance and revenue-cycle experience with hands-on application development, data integration, workflow automation, operational controls, and implementation leadership.
+
+My approach begins with a business problem, translates it into requirements, and selects technology based on feasibility, reliability, cost, and measurable outcomes.
+
+[LinkedIn](https://www.linkedin.com/in/alexlangenderfer) · [GitHub profile](https://github.com/thedarklordswife)
+
+## Featured independent development
+
+| Project | What it demonstrates | Case study |
+|---|---|---|
+| Serenity Soule Studio ERP | Full-stack application design, operational data models, inventory and workflow management | [ERP](case-studies/serenity-erp.md) |
+| Serenity Soule Member Portal | Member-facing application, identity and access, subscription integrations | [Member portal](case-studies/serenity-member-portal.md) |
+| Serenity Soule Enrollment | React application, membership selection and enrollment flow | [Enrollment](case-studies/serenity-enrollment.md) |
+| Serenity Soule Website | Content design, frontend implementation and customer journey | [Website](case-studies/serenity-website.md) |
+
+I independently conceived the Serenity Soule venture, business model, content, and applications and led their development. The public case studies describe the work without exposing private application source, credentials, customer records, or proprietary commercial details.
+
+## Selected professional experience
+
+| Capability | Evidence |
+|---|---|
+| Data integration and implementation | Six-month client data-ingestion initiative: schema, workflow design, testing and UAT |
+| Document-workflow automation | SharePoint-based auditing workflow with structured forms, JSON configuration and automation |
+| Billing operations automation | Airtable costing and approval workflow; simple job preparation reduced from about 30 minutes to 10–15 minutes |
+| Analytics and operational controls | SQL reporting, KPI development, reconciliation and access-control design |
+
+[Professional implementation and analytics case studies](case-studies/professional-systems.md)
+
+## Technical toolkit
+
+- **Applications:** React, JavaScript, HTML, CSS, Vite
+- **Backend and integrations:** Node.js, Express, REST APIs, Supabase, Stripe
+- **Data and analytics:** SQL, Excel, Power BI, reporting, ETL, data validation
+- **Low-code and workflow:** Airtable, SharePoint, JSON configuration, AI-assisted automation
+- **Delivery:** requirements engineering, process modeling, UAT, controls, documentation, training
+
+## Portfolio boundaries
+
+This repository is a curated public record, not a distribution of private software. Descriptions reflect repository artifacts and my experience; live deployment, production usage, and application security are not implied where not independently established. Professional case studies describe work at a high level and do not publish employer data or code. Current AI initiatives are described as in development, not completed results.
+
