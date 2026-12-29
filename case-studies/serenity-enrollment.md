@@ -1,7 +1,7 @@
 # Serenity Soule | Enrollment Application
 
-**Role:** Sole product designer and developer  
-**Project type:** Independent React web application  
+**Role:** Founder, sole creator and developer of Serenity Soule  
+**Project type:** Independent React web application for my own business venture  
 **Status:** Application source exists; live conversion metrics and production operation have not been verified.
 
 ## Objective
@@ -14,7 +14,9 @@ Create a focused membership enrollment experience that guides prospective custom
 - Dedicated membership-tier selection and success page components
 - Responsive frontend styling and a distinct enrollment journey
 
-## My contribution
+## My contribution as founder and sole developer
+
+Serenity Soule was my own venture. I conceived its business concept and model, authored its content, and developed its digital ecosystem myself; this was not a client engagement.
 
 I conceptualized the membership experience, authored the supporting content, defined the business model and independently developed the enrollment application.
 
