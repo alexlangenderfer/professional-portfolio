@@ -8,6 +8,12 @@ My approach begins with a business problem, translates it into requirements, and
 
 [LinkedIn](https://www.linkedin.com/in/alexlangenderfer) · [GitHub profile](https://github.com/alexlangenderfer)
 
+
+## Explore the software
+
+- **[Launch Serenity Soule ERP interactive demo](https://alexlangenderfer.github.io/professional-portfolio/)** — browse modules, search sample records, edit data and try return and quality-control workflows. An isolated interactive adaptation with synthetic data; the original production backend and proprietary source are private.
+- **[View the original Serenity Soule website](https://serenity-soule.github.io/Portfolio/serenity-soule-home%20(2).html)** — original published home page. [Browse all six rendered website pages](https://github.com/alexlangenderfer/professional-portfolio/blob/main/case-studies/serenity-website.md#explore-the-original-website).
+
 ## Serenity Soule | My independently founded venture
 
 Serenity Soule was my own entrepreneurial venture, not a client project. As its founder and sole creator and developer, I originated the concept, designed the business model, authored the content, and built the entire digital ecosystem, including the following four applications.
