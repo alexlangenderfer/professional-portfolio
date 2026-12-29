@@ -4,6 +4,17 @@
 **Project type:** Independent frontend web implementation for my own business venture  
 **Status:** Six HTML page artifacts are present in the website repository.
 
+## Explore the original website
+
+These are the original HTML pages published on GitHub Pages. Open each page directly; some legacy navigation links still target the original site routes or external services and may not resolve in this archive.
+
+- [Home](https://serenity-soule.github.io/Portfolio/serenity-soule-home%20(2).html)
+- [How it works](https://serenity-soule.github.io/Portfolio/serenity-soule-how-it-works.html)
+- [Membership](https://serenity-soule.github.io/Portfolio/serenity-soule-membership.html)
+- [Join](https://serenity-soule.github.io/Portfolio/serenity-soule-join%20(4).html)
+- [FAQs](https://serenity-soule.github.io/Portfolio/serenity-soule-faq.html)
+- [Contact](https://serenity-soule.github.io/Portfolio/serenity-soule-contact.html)
+
 ## Objective
 
 Communicate a new membership-based business model clearly and guide visitors from discovery to understanding the service and choosing whether to join.
