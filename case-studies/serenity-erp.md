@@ -1,7 +1,7 @@
 # Serenity Soule Studio | Operations ERP
 
-**Role:** Sole founder, product designer and developer  
-**Project type:** Independent full-stack business application  
+**Role:** Founder, sole creator and developer of Serenity Soule  
+**Project type:** Independent full-stack business application for my own business venture  
 **Status:** Application code and documented modules exist; live production operations and performance have not been represented as verified.
 
 ## Problem
@@ -29,7 +29,9 @@ flowchart LR
 - Operational data modeling, validation, reporting pages and audit-log functionality represented in repository structure
 - Deployment and operational scripts documented in the private repository
 
-## My contribution
+## My contribution as founder and sole developer
+
+Serenity Soule was my own venture. I conceived its business concept and model, authored its content, and developed its digital ecosystem myself; this was not a client engagement.
 
 I originated the business concept, created its operating model and content, and independently developed the software. I translated business workflows into application modules, data relationships, interface designs and operational rules.
 
