@@ -8,7 +8,9 @@ My approach begins with a business problem, translates it into requirements, and
 
 [LinkedIn](https://www.linkedin.com/in/alexlangenderfer) · [GitHub profile](https://github.com/alexlangenderfer)
 
-## Featured independent development
+## Serenity Soule | My independently founded venture
+
+Serenity Soule was my own entrepreneurial venture, not a client project. As its founder and sole creator and developer, I originated the concept, designed the business model, authored the content, and built the entire digital ecosystem, including the following four applications.
 
 | Project | What it demonstrates | Case study |
 |---|---|---|
@@ -17,7 +19,7 @@ My approach begins with a business problem, translates it into requirements, and
 | Serenity Soule Enrollment | React application, membership selection and enrollment flow | [Enrollment](case-studies/serenity-enrollment.md) |
 | Serenity Soule Website | Content design, frontend implementation and customer journey | [Website](case-studies/serenity-website.md) |
 
-I independently conceived the Serenity Soule venture, business model, content, and applications and led their development. The public case studies describe the work without exposing private application source, credentials, customer records, or proprietary commercial details.
+These case studies document my own venture without exposing private application source, credentials, customer records, or proprietary commercial details.
 
 ## Selected professional experience
 
